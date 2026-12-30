@@ -1,6 +1,6 @@
 # Machine Learning Coursework
 
-Selected LUMS CS331 coursework notebooks covering classical machine learning and neural networks. These educational submissions contain student implementations alongside course-provided scaffolding. Course materials and datasets remain subject to their respective terms.
+coursework notebooks covering classical machine learning and neural networks.
 
 | Notebook | Topics |
 | --- | --- |
@@ -10,4 +10,4 @@ Selected LUMS CS331 coursework notebooks covering classical machine learning and
 | 04_neural_networks | NumPy forward and backward passes, PyTorch fully connected networks on MNIST |
 | 05_decision_trees | Decision trees from scratch, depth experiments and evaluation |
 
-Open in Jupyter with Python. Dependencies vary by notebook and include NumPy, pandas, scikit-learn, Matplotlib, Seaborn and PyTorch. Some notebooks require external datasets. Outputs and personal identifiers have been removed for sharing.
+Open in Jupyter with Python. Outputs and personal identifiers have been removed for sharing.
